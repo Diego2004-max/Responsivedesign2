@@ -40,9 +40,9 @@ export default function Page() {
 
   return (
     <main className="min-h-screen bg-gray-50">
-      {/* Contenedor centrado y grid: columna para sidebar + columna para contenido */}
+      {/* Contenedor centrado*/}
       <div className="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-[240px_1fr]">
-        {/* Sidebar (oculto en móvil) */}
+        {/* Sidebar */}
         <aside className="hidden md:block">
           <Sidebar />
         </aside>
@@ -67,7 +67,7 @@ export default function Page() {
           {/* Parties */}
           <section className="mb-10">
             <h2 className="text-xl font-semibold mb-4 text-gray-900">Parties</h2>
-            {/* En móvil las cards ocupan todo el ancho (w-full), en md+ se muestran en fila */}
+            
             <div className="flex flex-wrap gap-4 justify-start">
               {parties.map((party) => (
                 <PartyCard
@@ -81,12 +81,12 @@ export default function Page() {
             </div>
           </section>
 
-          {/* Continue Watching */}
+          
           <CardGrid title="Continue watching" items={watching} />
         </div>
       </div>
 
-      {/* Círculos - fixed a la derecha (oculto en móvil). z-50 para que queden arriba */}
+      
       <Circles />
     </main>
   );

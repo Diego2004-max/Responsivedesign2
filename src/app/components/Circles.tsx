@@ -11,7 +11,6 @@ const friends = [
 export default function Circles() {
   return (
     <div className="fixed right-6 top-1/3 flex flex-col items-center space-y-4 z-50 hidden md:flex">
-      {/* Botón rojo encima del primer círculo */}
       <button className="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center text-xl border-2 border-white mb-2">
         +
       </button>
